@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+`cd ~ && curl -Lk https://github.com/calyso/dotfiles/tarball/master | tar --strip-components 1 -xz && source .bash_profile`
